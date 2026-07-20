@@ -4,13 +4,13 @@ A lightweight, high-performance Command-Line Interface (CLI) application built i
 
 ---
 
-## 📸 Overview
+## Overview
 
 This system allows users to create, store, display, and persist student records between program execution cycles without hardcoded storage constraints.
 
 ---
 
-## 🔑 Key Features
+## Key Features
 
 - **Dynamic Memory Allocation**: Uses `malloc()` and `realloc()` to automatically expand storage capacity at runtime as records grow.
 - **Binary Data Persistence**: Directly writes and reads binary representation of standard structures using `fwrite()` and `fread()`, eliminating custom serialization overhead.
@@ -19,7 +19,7 @@ This system allows users to create, store, display, and persist student records 
 
 ---
 
-## 🛠️ Technical Concepts Demonstrated
+## Technical Concepts Demonstrated
 
 | Concept | Implementation Details |
 | :--- | :--- |
@@ -30,7 +30,7 @@ This system allows users to create, store, display, and persist student records 
 
 ---
 
-## 🖥️ Getting Started
+## Getting Started
 
 ### Prerequisites
 A modern C compiler such as `gcc` or `clang`.
