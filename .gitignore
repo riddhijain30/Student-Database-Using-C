@@ -1,0 +1,12 @@
+# Executables
+*.exe
+*.out
+student_db
+
+# Binary Data Files
+*.bin
+students.bin
+
+# IDE and OS files
+.vscode/
+.DS_Store
